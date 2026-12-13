@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.idea/
+*.tsbuildinfo
+.env*
+!.env.example
+.DS_Store
+public/wasm/
+public/worker/
