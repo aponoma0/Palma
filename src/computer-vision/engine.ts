@@ -19,7 +19,7 @@ export class VisionEngine {
     ) {
       try {
         await new Promise<void>((resolve, reject) => {
-          this.worker = new Worker("/worker/hand-worker.js");
+          this.worker = new Worker(`${import.meta.env.BASE_URL}worker/hand-worker.js`);
           this.cancelInit = () => reject(new Error("disposed"));
           this.initTimer = setTimeout(
             () => reject(new Error("worker timeout")),

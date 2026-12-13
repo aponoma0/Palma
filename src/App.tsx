@@ -26,7 +26,7 @@ const Monitoring = lazy(() =>
 );
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <DataProvider>
         <ScrollReset />
         <Suspense

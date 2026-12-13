@@ -8,8 +8,8 @@ if (
   throw new Error("The local hand model is missing or incomplete.");
 const files = await readdir("public/wasm");
 if (
-  !files.some((f) => f.endsWith(".wasm")) ||
-  !files.some((f) => f.endsWith(".js"))
+  !files.includes("vision_wasm_internal.wasm") ||
+  !files.includes("vision_wasm_internal.js")
 )
   throw new Error("MediaPipe WASM assets missing. Run npm install.");
 console.info(
